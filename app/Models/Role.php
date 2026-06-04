@@ -76,6 +76,7 @@ class Role extends Model
         return match (self::normalize($name)) {
             self::ADMIN => 'admin.index',
             self::MANAGER => 'manajer.index',
+            self::MAINTENANCE => 'pemeliharaan.index',
             default => 'report-ops.index',
         };
     }
